@@ -1,0 +1,37 @@
+<?php
+    // integer = bilangan bulat
+    echo "Decimal: ";
+    var_dump(1234);
+
+    echo "Octal: ";
+    var_dump(0123);
+    
+    echo "Hexadecimal: ";
+    var_dump(0x1A);
+    
+    echo "Binaryy: ";
+    var_dump(0b11111111);
+    
+    echo "Underscore in Number: ";
+    var_dump(1_234_567);
+
+    // floating point = bilangan pecahan
+    echo "Floating Point: ";
+    var_dump(1.234);
+
+    echo "Floating Point dengan E notation Plus: (1.2 x 1000): ";
+    var_dump(1.2e3);
+    
+    echo "Floating Point dengan E notation Minus: (1.2 x 0.001): ";
+    var_dump(1.2e-3);
+    
+    echo "Underscore in Floating Point: ";
+    var_dump(1_234.567);
+
+    // integer overflow
+    echo "Integer Overflow: ";
+    var_dump(9223372036854775807); // int
+
+    echo "Integer Overflow: ";
+    var_dump(9223372036854775808); // float
+?>
